@@ -1,0 +1,1 @@
+![Arch](https://github.com/maksgithub/ABTestArch/blob/master/Architecture%20view%20for%20Guard.GUI_1.png)
